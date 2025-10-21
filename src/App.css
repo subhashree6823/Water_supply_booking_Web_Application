@@ -1,0 +1,28 @@
+/* Full-page centering wrapper */
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #cce7ff;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Card styling for forms and dashboards */
+.card {
+  padding: 2em;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  max-width: 600px;
+  width: 100%;
+  text-align: left;
+}
+
+/* Logo */
+.logo {
+  display: block;
+  margin: 0 auto 10px;
+  height: 80px;
+}
